@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Secrets — NUNCA commitear
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+creds.json
+~/.polybot/
+
+# DB
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+audit.jsonl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# OS
+Thumbs.db
