@@ -1,30 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="POLYBOT: Bot modular de trading para mercados de predicción">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0f0e0d"/><stop offset="1" stop-color="#191715"/>
+      <stop offset="0" stop-color="#141312"/><stop offset="1" stop-color="#1c1a18"/>
     </linearGradient>
     <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#8a7248" stop-opacity="0"/><stop offset="0.5" stop-color="#b99a66"/><stop offset="1" stop-color="#8a7248" stop-opacity="0"/>
     </linearGradient>
-    <filter id="stone" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.004 0.009" numOctaves="4" seed="61"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.80  0 0 0 0 0.74  0 0 0 0 0.64  1.5 0 0 0 -0.55"/>
-    </filter>
-    <filter id="veins" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.0030 0.0070" numOctaves="5" seed="68"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.79  0 0 0 0 0.69  0 0 0 0 0.52  1 0 0 0 0"/>
-      <feComponentTransfer><feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0.12 0.9 0.12 0 0 0 0 0 0 0 0 0"/></feComponentTransfer>
-    </filter>
-    <radialGradient id="shade" cx="0.5" cy="0.5" r="0.75">
-      <stop offset="0" stop-color="#0f0e0d" stop-opacity="0.82"/><stop offset="1" stop-color="#0f0e0d" stop-opacity="0.15"/>
+    <radialGradient id="light" cx="0.12" cy="0" r="0.9">
+      <stop offset="0" stop-color="#b99a66" stop-opacity="0.10"/><stop offset="1" stop-color="#b99a66" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="clip"><rect width="1200" height="280" rx="10"/></clipPath>
   </defs>
   <g clip-path="url(#clip)">
     <rect width="1200" height="280" fill="url(#bg)"/>
-    <rect width="1200" height="280" filter="url(#stone)" opacity="0.10"/>
-    <rect width="1200" height="280" filter="url(#veins)" opacity="0.30"/>
-    <rect width="1200" height="280" fill="url(#shade)"/>
+    <rect width="1200" height="280" fill="url(#light)"/>
+    <circle cx="1116" cy="294" r="90" fill="none" stroke="#b99a66" stroke-width="1" opacity="0.16"/><circle cx="1116" cy="294" r="134" fill="none" stroke="#b99a66" stroke-width="1" opacity="0.14"/><circle cx="1116" cy="294" r="179" fill="none" stroke="#b99a66" stroke-width="1" opacity="0.12"/><circle cx="1116" cy="294" r="224" fill="none" stroke="#b99a66" stroke-width="1" opacity="0.10"/><circle cx="1116" cy="294" r="269" fill="none" stroke="#b99a66" stroke-width="1" opacity="0.08"/><circle cx="1116" cy="294" r="314" fill="none" stroke="#b99a66" stroke-width="1" opacity="0.06"/>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="279" rx="10" fill="none" stroke="#34302a"/>
   <text x="600.0" y="90.0" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="4.5" fill="#b99a66">PYTHON · BACKTEST · PAPER TRADING</text>
