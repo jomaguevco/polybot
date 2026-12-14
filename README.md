@@ -4,7 +4,7 @@
 
 # polybot — Polymarket Trading Bot
 
-> ⚠️ **DISCLAIMER**
+> **DISCLAIMER**
 >
 > Este bot puede perder **todo tu capital**. No es asesoría financiera.
 > Polymarket opera con tokens binarios sobre eventos del mundo real; los precios
